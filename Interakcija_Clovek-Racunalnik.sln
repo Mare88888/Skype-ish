@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interakcija_Clovek-Racunalnik", "Interakcija_Clovek-Racunalnik\Interakcija_Clovek-Racunalnik.csproj", "{BB6F3035-0919-46C4-AE2C-25F58FE9E384}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB6F3035-0919-46C4-AE2C-25F58FE9E384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB6F3035-0919-46C4-AE2C-25F58FE9E384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB6F3035-0919-46C4-AE2C-25F58FE9E384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB6F3035-0919-46C4-AE2C-25F58FE9E384}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B0954E5-4ECA-4026-B0D4-CC8F15A14DFA}
+	EndGlobalSection
+EndGlobal
